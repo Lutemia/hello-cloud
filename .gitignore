@@ -1,0 +1,25 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash log files
+crash.log
+
+# Exclude Terraform directories
+.terraform/
+
+# Sensitive variable files
+*.tfvars
+
+# PEM files, SSH keys (if you accidentally add them)
+*.pem
+*.key
+
+# Public SSH key (optional, if you want to keep it private)
+public_key.pub
+
+# MacOS system files (optional)
+.DS_Store
+
+# VS Code settings (optional, if you want to exclude workspace config)
+.vscode/
